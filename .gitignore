@@ -12,8 +12,8 @@ node_modules/
 # IDE
 .idea/
 *.iml
-.vscode/
 .history/
 
 # Remove after prepare project
 app/src/components/Handsontable/
+config.bat
